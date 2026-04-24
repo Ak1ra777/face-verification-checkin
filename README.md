@@ -2,7 +2,7 @@
 
 Real-time webcam face verification using MediaPipe face detection, ArcFace ONNX embeddings, cosine-distance matching, and PostgreSQL-backed enrollment.
 
-This is a portfolio-ready prototype for a check-in or identity verification workflow. It is not a production biometric system.
+This project is a local prototype for check-in and identity verification workflows. It is designed for learning, experimentation, and demonstration, not production access control.
 
 ## What It Does
 
@@ -11,6 +11,15 @@ This is a portfolio-ready prototype for a check-in or identity verification work
 - Verifies a live webcam face against enrolled identities.
 - Requires a stable match for a configurable number of seconds before accepting.
 - Avoids saving face images by default.
+
+## Highlights
+
+- Real-time webcam enrollment and verification.
+- MediaPipe face detection with ArcFace ONNX embeddings.
+- PostgreSQL-backed identity and embedding storage.
+- Cosine-distance matching with configurable thresholds.
+- Temporal match stabilization to reduce one-frame false accepts.
+- Privacy-first defaults: local face snapshots are disabled and ignored by Git.
 
 ## Architecture
 
@@ -118,13 +127,3 @@ python -m unittest discover -s tests
 - Threshold calibration depends on camera, lighting, model, and enrollment quality.
 - PostgreSQL is required for the current enrollment/verification flow.
 - OpenCV webcam windows require a local desktop session.
-
-## Portfolio Notes
-
-Suggested CV bullet:
-
-> Built a real-time face verification prototype using MediaPipe detection, ArcFace ONNX embeddings, PostgreSQL enrollment, and temporal match stabilization.
-
-Suggested GitHub topics:
-
-`computer-vision`, `face-verification`, `arcface`, `onnxruntime`, `mediapipe`, `opencv`, `postgresql`, `biometrics`, `python`
