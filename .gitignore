@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments
+.venv/
+venv/
+env/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# IDE/editor files
+.idea/
+.vscode/
+
+# Biometric data and local captures
+data/faces/*
+!data/faces/.gitkeep
+
+# Model weights are large and may have separate licenses.
+app/models/*
+!app/models/.gitkeep
+
+# Local runtime output
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+# Codex/local agent files
+.codex
